@@ -1,5 +1,16 @@
 [
   {
+    "storyId": "c_95e8b596c76e3956",
+    "headline": "Sujal Jaiswar produces low-cost AI Batman video series",
+    "videoTitle": "A Batman Movie Made For Under $60 Using AI #Shorts",
+    "videoPath": "/home/runner/work/nextai-video-generator/nextai-video-generator/out/c_95e8b596c76e3956.mp4",
+    "audioPath": "/home/runner/work/nextai-video-generator/nextai-video-generator/build/c_95e8b596c76e3956_audio.mp3",
+    "durationSeconds": 30.01,
+    "postedAt": "2026-12-12T19:41:41.805Z",
+    "youtubeUrl": "https://youtube.com/shorts/zA0mfzhWFO0",
+    "instagramUrl": "https://www.instagram.com/reel/Dg3E_xtPykQ/"
+  },
+  {
     "storyId": "c_d90f600e91bd3b5b",
     "headline": "Google updates SynthID Detector to spot C2PA content credentials",
     "videoTitle": "Google SynthID Exposes Fake AI Media! #Shorts",
